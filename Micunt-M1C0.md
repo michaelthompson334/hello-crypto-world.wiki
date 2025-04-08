@@ -5,3 +5,5 @@ micunt is ETH crypto coin with a difficulty using [gyroscope](https://openseause
 [live carts also purchasing capability](https://apespace.io/eth/0xc2e0835a62188e586e2b3aa7c692781dc13080ec)
 
 [micunt M1C0 white paper](https://docs.google.com/presentation/d/18rJnnx6Fyg8rAcUI1-TBd2_XKLiXi4tOYawF6tk4cyw/edit?usp=sharing)
+
+[micunt M1C0](https://github.com/michaelthompson334/hello-crypto-world.wiki.git)
