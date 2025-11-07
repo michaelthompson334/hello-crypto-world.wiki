@@ -1,5 +1,7 @@
 ![M1C0](https://storage.googleapis.com/mint-token-images/1740350529375-2023-05-11%20(2)nininu780890.jpg)
 
+[M1C0](![thumbnail_IMG_0278 (1) 2615](https://github.com/user-attachments/assets/394352ab-5b98-40d9-8801-a5142cc551c7))
+
 micunt is ETH crypto coin with a difficulty using [gyroscope](https://openseauserdata.com/frameable-model-viewer.html?model-view-src=https://raw.seadn.io/files/e37e092b766fa70963313d1f4f1d2f4e.glb) nft from its routes. This idea has not been connected to crypto until the release of micunt M1C0. The first steps towards crypto address global positioning recognition using the basic rules of the everyday uses of [gyroscope's](https://openseauserdata.com/frameable-model-viewer.html?model-view-src=https://raw.seadn.io/files/b56075a26aacdb4cd298264ac302cc0a.glb) in and with electronic hardware.
 
 [live carts also purchasing capability](https://apespace.io/eth/0xc2e0835a62188e586e2b3aa7c692781dc13080ec)
