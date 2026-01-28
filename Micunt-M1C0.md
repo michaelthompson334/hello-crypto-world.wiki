@@ -17,6 +17,6 @@ micunt is ETH crypto coin with a difficulty using [gyroscope](https://openseause
 
 [micunt M1C0 white paper](https://docs.google.com/presentation/d/18rJnnx6Fyg8rAcUI1-TBd2_XKLiXi4tOYawF6tk4cyw/edit?usp=sharing)
 
-[micunt M1C0](https://openseauserdata.com/frameable-model-viewer.html?model-view-src=https://raw.seadn.io/files/c0f41b91f10df33644ccf3392684e7aa.glb)
+[micunt M1C0](https://opensea.io/gallery/0x4bf6cf945573fb7388a61f7f478baed59a436259/c76531cd7cf63eda916cac5c0d1b82ea)
 
 [**age verification**](https://app.adjust.com/bni3nwd?campaign=Tell_A_Friend)
