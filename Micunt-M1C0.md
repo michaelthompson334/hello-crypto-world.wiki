@@ -16,7 +16,7 @@
 ![thumbnail_IMG_0034 (1)01-1](https://github.com/user-attachments/assets/0b19273a-2cee-4273-8f0c-5db6fcda4b8c)
 )[M3C5 POL/MATIC](https://t.me/M1C0_bot)
 ![M4C1 POL/MATIC](
-![thumbnail_IMG_0303000555](https://github.com/user-attachments/assets/da699b2c-e1ab-4498-978f-3bc3b0488f59)
+![thumbnail_IMG_0303000555](https://github.com/user-attachments/assets/cc3d715e-a6fd-4f3a-bb52-f9f284099cd5)
 )
 )[M4C1 POL/MATIC](https://t.me/M3C5_bot)
 
