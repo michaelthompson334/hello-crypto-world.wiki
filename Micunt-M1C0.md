@@ -18,7 +18,7 @@
 [M4C1 POL/MATIC](
 ![thumbnail_IMG_0303000555](https://github.com/user-attachments/assets/41915374-c543-4c00-a7ac-f6c5be34c205)
 )
-)
+
 
 micunt is ETH crypto coin with a difficulty using [gyroscope](https://opensea.io/item/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/34359540682245611172592267646347767202964216902361553598217149051169065148224) nft from its routes. This idea has not been connected to crypto until the release of micunt M1C0. The first steps towards crypto address global positioning recognition using the basic rules of the everyday uses of [gyroscope's](https://opensea.io/item/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/34359540682245611172592267646347767202964216902361553598217149032477367468033) in and with electronic hardware.
 
