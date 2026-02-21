@@ -9,13 +9,13 @@
 [M1C0 POL/MATIC](
 ![thumbnail_IMG_0278 (1) 2615](https://github.com/user-attachments/assets/b23b9fbf-a6a3-4f24-a7be-86b2ae6d1607)
 )
-[M4C2 ETH _Parent token M1C0 ETH_](
+[M4C2 ETH](
 ![thumbnail_IMG_0034 (1)01](https://github.com/user-attachments/assets/80e11492-20ee-4bcb-88b3-34e9fc3b7c9b)
 )
-[M3C2 POL/MATIC _parent token M1C0 POL/MATIC_](
+[M3C2 POL/MATIC](
 ![thumbnail_IMG_0034 (1)01](https://github.com/user-attachments/assets/80e11492-20ee-4bcb-88b3-34e9fc3b7c9b)
 )
-[M4C1 POL/MATIC _parent token SOL POL/MATIC_](
+[M4C1 POL/MATIC](
 ![thumbnail_IMG_0303000555](https://github.com/user-attachments/assets/64176149-5323-4dd0-959b-a91620cd9e2d)
 )
 
