@@ -15,10 +15,10 @@
 [M3C5 POL/MATIC](
 ![thumbnail_IMG_0034 (1)01-1](https://github.com/user-attachments/assets/0b19273a-2cee-4273-8f0c-5db6fcda4b8c)
 )[M3C5 POL/MATIC](https://t.me/M1C0_bot)
+
 ![M4C1 POL/MATIC](
-![thumbnail_IMG_0303000555](https://github.com/user-attachments/assets/cc3d715e-a6fd-4f3a-bb52-f9f284099cd5)
-)
-)[M4C1 POL/MATIC](https://t.me/M3C5_bot)
+<img width="36" height="36" alt="thumbnail_IMG_0303" src="https://github.com/user-attachments/assets/cd3d9824-1e32-4392-a07b-9d50e0545449" />)
+[M4C1 POL/MATIC](https://t.me/M3C5_bot)
 
 
 micunt is ETH crypto coin with a difficulty using [gyroscope](https://opensea.io/item/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/34359540682245611172592267646347767202964216902361553598217149051169065148224) nft from its routes. This idea has not been connected to crypto until the release of micunt M1C0. The first steps towards crypto address global positioning recognition using the basic rules of the everyday uses of [gyroscope's](https://opensea.io/item/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/34359540682245611172592267646347767202964216902361553598217149032477367468033) in and with electronic hardware.
