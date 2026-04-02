@@ -1,9 +1,5 @@
 ![M1C0](https://storage.googleapis.com/mint-token-images/1740350529375-2023-05-11%20(2)nininu780890.jpg)
 
-![M4C2+M3C5](
-![image](https://github.com/user-attachments/assets/cf885bbe-5680-4fbf-98ba-c29a7e5d97cf)
-)
-
 [M1C0 ETH](
 ![thumbnail_IMG_0278 (1) 2615](https://github.com/user-attachments/assets/b23b9fbf-a6a3-4f24-a7be-86b2ae6d1607)
 )
